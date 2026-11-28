@@ -264,7 +264,7 @@ marker on the drone if needed), z about 0 on the floor (tune <code>&lt;G&gt;</co
 
 <h3>9.6 Is the drone on the WiFi?</h3>
 <pre>nmap -sn -n 192.168.1.0/24                                        <span class="c"># who is on the network</span>
-nmap -Pn -n -p 23 192.168.1.173 192.168.1.77 192.168.1.55 192.168.1.142   <span class="c"># drones 1, 2, 3, 4: "open" = link server answering</span></pre>
+nmap -Pn -n -p 23 192.168.1.173 192.168.1.77 192.168.1.9 192.168.1.142   <span class="c"># drones 1, 2, 3, 4: "open" = link server answering</span></pre>
 <p class="small">"filtered" = drone off or not on this WiFi. Confirm the identity by the MAC (<code>ip neigh</code>) against <code>drones.yaml</code>.
 Then <code>make drones_live IDS=1</code> (propellers off) for connected / imu / attitude / battery.</p>
 
