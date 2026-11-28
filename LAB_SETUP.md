@@ -259,10 +259,10 @@ Good: sideways residual **below about 8 mm**, rotation residual median a few deg
    |---|---|---|
    | 1 | 192.168.1.173 | 2c:f4:32:51:af:3b |
    | 2 | 192.168.1.77 | 2c:f4:32:51:a9:bf |
-   | 3 | 192.168.1.55 | 2c:f4:32:11:f7:49 |
+   | 3 (Pluto_2026_2421) | 192.168.1.9 | 2c:f4:32:51:af:93 |
    | 4 (Pluto_2026_2544) | 192.168.1.142 | 2c:f4:32:11:d8:78 |
 
-   Drone 3 is in `+++AT MODE 3` (router + its own hotspot `Pluto_2026_2543`); drones 2 and 4 are in station-only mode on the `Qualisys` router (`+++AT MODE 1`). In that mode the Pluto has no hotspot, so you cannot reach it directly if the router
+   Drone 3 is now Pluto_2026_2421 (the old Pluto_2026_2543 at .55 is offline); drones 2, 3 and 4 are in station-only mode on the `Qualisys` router (`+++AT MODE 1`). In that mode the Pluto has no hotspot, so you cannot reach it directly if the router
    or the IP is wrong: use a DHCP reservation. You choose which drones to fly when you start (`./swarm_up.sh real_camera 1`); the `enabled` flag only matters for `make drones` without a list.
 
 ### 7.2 Check them (props off)
